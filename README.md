@@ -1,5 +1,8 @@
 # Claude Inference Mode Switcher
 
+<img width="246" height="131" alt="Screenshot of dropdown menu" src="https://github.com/user-attachments/assets/5e4935c6-4a09-4b61-bbf7-f2e2c3ea67c4" />
+
+
 This small macOS menu bar app switches Claude Desktop between using a Claude Subscription plan and using a third-party inference provider, restarting Claude Desktop when the setting is changed. 
 
 To configure one or more third-party inference providers using Claude Desktop, see the [In-app configuration guide](https://claude.com/docs/third-party/claude-desktop/in-app-configuration).
