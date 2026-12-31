@@ -172,8 +172,8 @@ echo "Repository: https://github.com/$REPO"
 echo "Release:    $TAG at ${COMMIT:0:7}"
 echo "File:       $ZIP"
 ANSWER=
-read -r -p "Type $TAG to publish it, or anything else to stop: " ANSWER || true
-[[ $ANSWER == "$TAG" ]] || die "not published"
+read -r -p "Type $VERSION to publish it, or anything else to stop: " ANSWER || true
+[[ $ANSWER == "$TAG" || $ANSWER == "$VERSION" ]] || die "not published"
 
 gh release create "$TAG" "$ZIP" --repo "$REPO" --target "$COMMIT" --title "$TAG" --generate-notes ||
     die "publishing failed; check https://github.com/$REPO/releases for a leftover draft before retrying"
