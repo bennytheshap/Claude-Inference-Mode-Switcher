@@ -28,4 +28,4 @@ Then run it for real:
 scripts/release.sh 1.0
 ```
 
-This also notarizes the app with Apple, which usually takes a few minutes, and asks before it creates the `v1.0` tag and release. The version you type is the only place to set it; the build number is the number of commits.
+This also notarizes the app with Apple, which usually takes a few minutes, and asks before it creates the `v1.0` tag and release. You can type the version as `1.0` or `v1.0`; the tag is `v1.0` either way. That is the only place to set it; the build number is the number of commits.

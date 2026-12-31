@@ -34,8 +34,9 @@ for arg in "$@"; do
     esac
 done
 [[ -n $VERSION ]] || { usage >&2; exit 1; }
+VERSION=${VERSION#v} # v1.0 and 1.0 mean the same release
 [[ $VERSION =~ ^(0|[1-9][0-9]*)(\.(0|[1-9][0-9]*)){1,2}$ ]] ||
-    die "version must look like 1.2 or 1.2.3, without a leading v (got '$VERSION')"
+    die "version must look like 1.2 or 1.2.3 (got '$VERSION')"
 TAG=v$VERSION
 
 cd "$(dirname "$0")/.."
