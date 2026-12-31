@@ -1,0 +1,299 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXFileReference section */
+		C1A0DE000000000000000014 /* ClaudeDeploymentModeSwitcher.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClaudeDeploymentModeSwitcher.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C1A0DE000000000000000015 /* ClaudeDeploymentModeSwitcherTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ClaudeDeploymentModeSwitcherTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		C1A0DE00000000000000000A /* App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = App;
+			sourceTree = "<group>";
+		};
+		C1A0DE00000000000000000B /* Core */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Core;
+			sourceTree = "<group>";
+		};
+		C1A0DE00000000000000000C /* Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C1A0DE00000000000000001F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C1A0DE000000000000000029 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C1A0DE000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				C1A0DE00000000000000000A /* App */,
+				C1A0DE00000000000000000B /* Core */,
+				C1A0DE00000000000000000C /* Tests */,
+				C1A0DE000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C1A0DE000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C1A0DE000000000000000014 /* ClaudeDeploymentModeSwitcher.app */,
+				C1A0DE000000000000000015 /* ClaudeDeploymentModeSwitcherTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C1A0DE000000000000000004 /* ClaudeDeploymentModeSwitcher */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C1A0DE00000000000000003C /* Build configuration list for PBXNativeTarget "ClaudeDeploymentModeSwitcher" */;
+			buildPhases = (
+				C1A0DE00000000000000001E /* Sources */,
+				C1A0DE00000000000000001F /* Frameworks */,
+				C1A0DE000000000000000020 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C1A0DE00000000000000000A /* App */,
+				C1A0DE00000000000000000B /* Core */,
+			);
+			name = ClaudeDeploymentModeSwitcher;
+			productName = ClaudeDeploymentModeSwitcher;
+			productReference = C1A0DE000000000000000014 /* ClaudeDeploymentModeSwitcher.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C1A0DE000000000000000005 /* ClaudeDeploymentModeSwitcherTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C1A0DE000000000000000046 /* Build configuration list for PBXNativeTarget "ClaudeDeploymentModeSwitcherTests" */;
+			buildPhases = (
+				C1A0DE000000000000000028 /* Sources */,
+				C1A0DE000000000000000029 /* Frameworks */,
+				C1A0DE00000000000000002A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C1A0DE00000000000000000B /* Core */,
+				C1A0DE00000000000000000C /* Tests */,
+			);
+			name = ClaudeDeploymentModeSwitcherTests;
+			productName = ClaudeDeploymentModeSwitcherTests;
+			productReference = C1A0DE000000000000000015 /* ClaudeDeploymentModeSwitcherTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C1A0DE000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+			};
+			buildConfigurationList = C1A0DE000000000000000032 /* Build configuration list for PBXProject "ClaudeDeploymentModeSwitcher" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C1A0DE000000000000000002;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C1A0DE000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C1A0DE000000000000000004 /* ClaudeDeploymentModeSwitcher */,
+				C1A0DE000000000000000005 /* ClaudeDeploymentModeSwitcherTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C1A0DE000000000000000020 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C1A0DE00000000000000002A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C1A0DE00000000000000001E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C1A0DE000000000000000028 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		C1A0DE000000000000000033 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		C1A0DE000000000000000034 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		C1A0DE00000000000000003D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VZ785DT2K3;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Claude Mode Switcher";
+				INFOPLIST_KEY_LSUIElement = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.getdown.claudeinferenceswitcher;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		C1A0DE00000000000000003E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VZ785DT2K3;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Claude Mode Switcher";
+				INFOPLIST_KEY_LSUIElement = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.getdown.claudeinferenceswitcher;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		C1A0DE000000000000000047 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = local.ClaudeDeploymentModeSwitcherTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		C1A0DE000000000000000048 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = local.ClaudeDeploymentModeSwitcherTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C1A0DE000000000000000032 /* Build configuration list for PBXProject "ClaudeDeploymentModeSwitcher" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C1A0DE000000000000000033 /* Debug */,
+				C1A0DE000000000000000034 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C1A0DE00000000000000003C /* Build configuration list for PBXNativeTarget "ClaudeDeploymentModeSwitcher" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C1A0DE00000000000000003D /* Debug */,
+				C1A0DE00000000000000003E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C1A0DE000000000000000046 /* Build configuration list for PBXNativeTarget "ClaudeDeploymentModeSwitcherTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C1A0DE000000000000000047 /* Debug */,
+				C1A0DE000000000000000048 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C1A0DE000000000000000001 /* Project object */;
+}
