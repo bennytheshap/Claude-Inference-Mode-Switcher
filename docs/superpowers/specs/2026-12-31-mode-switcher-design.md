@@ -7,7 +7,7 @@
 **Behavior**
 - Menu: Use Claude Subscription, Use 3P Inference (checkmark on the saved mode), Quit.
 - Choosing a mode changes only `deploymentMode`; all other settings are kept. Key order may change. A file that isn't a JSON object is reported and left untouched. A missing file is created.
-- Then ask whether to restart Claude Desktop, defaulting to Yes; offer to open it if it isn't running.
+- Then ask whether to restart Claude Desktop, defaulting to Yes. If it isn't running, offer to open it, defaulting to No. Escape always means No.
 - Restart: quit normally, wait for exit, write the mode again, reopen. The second write is needed because a running Claude keeps settings in memory and may save over ours. Never force quit; on timeout, tell the user.
 
 **Non-goals:** launch at login, configuring the 3P provider.

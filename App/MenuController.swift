@@ -56,9 +56,17 @@ final class MenuController: NSObject, NSMenuDelegate {
         alert.informativeText = running
             ? "“\(mode.menuTitle)” takes effect after a restart. Restarting interrupts anything Claude is doing."
             : "Claude Desktop will open with “\(mode.menuTitle)”."
-        alert.addButton(withTitle: "Yes") // The first button is the default.
-        alert.addButton(withTitle: "No").keyEquivalent = "\u{1b}"
-        guard show(alert) == .alertFirstButtonReturn else { return }
+        // The first button is the default. Don't open Claude by default if it wasn't already running.
+        let yes: NSApplication.ModalResponse = running ? .alertFirstButtonReturn : .alertSecondButtonReturn
+        let no: NSButton
+        if running {
+            alert.addButton(withTitle: "Yes")
+            no = alert.addButton(withTitle: "No")
+        } else {
+            no = alert.addButton(withTitle: "No")
+            alert.addButton(withTitle: "Yes")
+        }
+        guard show(alert, escapeButton: no) == yes else { return }
 
         isRestarting = true
         Task {
@@ -90,7 +98,15 @@ final class MenuController: NSObject, NSMenuDelegate {
         _ = show(alert)
     }
 
-    private func show(_ alert: NSAlert) -> NSApplication.ModalResponse {
+    private func show(_ alert: NSAlert, escapeButton: NSButton? = nil) -> NSApplication.ModalResponse {
+        // A button has only one key equivalent, so the default button (Return) can't also be given Escape.
+        let monitor = NSEvent.addLocalMonitorForEvents(matching: .keyDown) { event in
+            guard let escapeButton, event.charactersIgnoringModifiers == "\u{1b}" else { return event }
+            escapeButton.performClick(nil)
+            return nil
+        }
+        defer { monitor.map(NSEvent.removeMonitor) }
+
         // Without a Dock icon, the alert could otherwise open behind other windows.
         NSApp.activate()
         alert.window.level = .floating
